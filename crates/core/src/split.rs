@@ -31,6 +31,6 @@ pub fn is_train(split: &Split) -> bool {
 #[test]
 fn train_check_works() {
     assert!(is_train(&Split::Train));
-    assert!(is_train(&Split::Validation));
-    assert!(is_train(&Split::Test));
+    assert!(!is_train(&Split::Validation));
+    assert!(!is_train(&Split::Test));
 }
